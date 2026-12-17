@@ -1,0 +1,164 @@
+{
+  "company_name": "Nexora Technologies",
+  "synthetic_data_notice": "SYNTHETIC LEARNING DATA \u2014 NOT REAL COMPANY POLICIES.",
+  "policies": [
+    {
+      "policy_id": "POL-HR-001",
+      "title": "Employee Leave Policy",
+      "category": "Human Resources",
+      "version": "v2.1",
+      "effective_date": "2026-01-01",
+      "owner": "Human Resources Department",
+      "summary": "Covers annual PTO (20 days), sick leave (10 days), parental leave (16/6 weeks), bereavement, public holidays, carryover, and notice rules.",
+      "markdown_file": "POL-HR-001_employee_leave_policy.md",
+      "pdf_file": "POL-HR-001_employee_leave_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Scope",
+        "2. Paid Time Off (Annual Earned Leave)",
+        "3. Sick and Wellness Leave",
+        "4. Parental and Family Leave",
+        "5. Bereavement and Public Holidays",
+        "6. Policy Compliance and Cross-References"
+      ]
+    },
+    {
+      "policy_id": "POL-HR-002",
+      "title": "HR and Attendance Policy",
+      "category": "Human Resources",
+      "version": "v1.4",
+      "effective_date": "2026-01-01",
+      "owner": "Human Resources Operations",
+      "summary": "Defines 40-hour workweek, 9 AM-6 PM office hours, 10 AM-4 PM core hours, 15-minute grace period, absence reporting, and TimePortal tracking.",
+      "markdown_file": "POL-HR-002_hr_and_attendance_policy.md",
+      "pdf_file": "POL-HR-002_hr_and_attendance_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Scope",
+        "2. Standard Working Hours and Core Hours",
+        "3. Punctuality and Tardiness",
+        "4. Unplanned Absence Reporting",
+        "5. Time Tracking and Overtime",
+        "6. Cross-References"
+      ]
+    },
+    {
+      "policy_id": "POL-SEC-001",
+      "title": "IT and Information Security Policy",
+      "category": "Information Security",
+      "version": "v3.0",
+      "effective_date": "2026-01-15",
+      "owner": "Information Security & IT Infrastructure",
+      "summary": "Mandates MFA, 14+ char passwords, BitLocker/FileVault encryption, 5-minute screen lock, VPN usage, 4 data tiers, AI upload restrictions, and 1-hour incident reporting.",
+      "markdown_file": "POL-SEC-001_it_and_information_security_policy.md",
+      "pdf_file": "POL-SEC-001_it_and_information_security_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Scope",
+        "2. Authentication and Password Standards",
+        "3. Endpoint and Device Security",
+        "4. Network Security and Acceptable AI/Cloud Use",
+        "5. Security Incident Reporting",
+        "6. Cross-References"
+      ]
+    },
+    {
+      "policy_id": "POL-FIN-001",
+      "title": "Expense Reimbursement Policy",
+      "category": "Finance & Accounting",
+      "version": "v1.3",
+      "effective_date": "2026-01-01",
+      "owner": "Finance & Accounting Department",
+      "summary": "Establishes 30-day SpendFlow receipt submission, domestic/international meal per diems ($50/$75), hotel caps, airfare rules, and manager/VP/CFO approval tiers.",
+      "markdown_file": "POL-FIN-001_expense_reimbursement_policy.md",
+      "pdf_file": "POL-FIN-001_expense_reimbursement_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Scope",
+        "2. Submission Rules and Timelines",
+        "3. Business Travel, Meals, and Lodging Limits",
+        "4. Approval Thresholds",
+        "5. Home Office and Learning Stipends",
+        "6. Non-Reimbursable Expenses"
+      ]
+    },
+    {
+      "policy_id": "POL-HR-003",
+      "title": "Work From Home Policy",
+      "category": "Workplace & Remote",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "owner": "Human Resources & Workplace Experience",
+      "summary": "Details hybrid model (up to 2 WFH days/week, Tue/Wed anchor days), 90-day probation eligibility, $750 home office stipend, VPN use, and 15-day Work From Anywhere allowance.",
+      "markdown_file": "POL-HR-003_work_from_home_policy.md",
+      "pdf_file": "POL-HR-003_work_from_home_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Hybrid Work Model",
+        "2. Eligibility and Probation Rules",
+        "3. Remote Availability and Workspace Standards",
+        "4. Home Office Equipment Stipend",
+        "5. Temporary Work From Anywhere (International / Out-of-State)"
+      ]
+    },
+    {
+      "policy_id": "POL-HR-004",
+      "title": "Employee Onboarding Policy",
+      "category": "People Operations",
+      "version": "v1.2",
+      "effective_date": "2026-01-01",
+      "owner": "People Operations & Talent Enablement",
+      "summary": "Outlines pre-boarding, Day 1 orientation, 7-day Code of Conduct & 14-day security training deadlines, 90-day probation check-ins (30/60/90), and unlocked benefits.",
+      "markdown_file": "POL-HR-004_employee_onboarding_policy.md",
+      "pdf_file": "POL-HR-004_employee_onboarding_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Scope",
+        "2. Pre-Boarding (T-5 Business Days Before Start)",
+        "3. Day 1 and Week 1-2 Milestones",
+        "4. 90-Day Probation Period and Check-Ins",
+        "5. Health Insurance Effective Date"
+      ]
+    },
+    {
+      "policy_id": "POL-HR-005",
+      "title": "Salary and Benefits Policy",
+      "category": "Total Rewards",
+      "version": "v2.2",
+      "effective_date": "2026-01-01",
+      "owner": "Total Rewards & Payroll",
+      "summary": "Describes bi-weekly payroll, annual Feb-Mar reviews (effective Apr 1), 90%/75% health premium coverage, 4% immediate-vesting retirement match, $1,500 L&D budget, and $2,500 referral bonus.",
+      "markdown_file": "POL-HR-005_salary_and_benefits_policy.md",
+      "pdf_file": "POL-HR-005_salary_and_benefits_policy.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Compensation Philosophy",
+        "2. Payroll Schedule and Annual Reviews",
+        "3. Health, Dental, and Vision Insurance",
+        "4. Retirement Savings Match",
+        "5. Learning & Development and Referral Bonuses",
+        "6. Cross-References"
+      ]
+    },
+    {
+      "policy_id": "POL-GOV-001",
+      "title": "Code of Conduct",
+      "category": "Governance & Ethics",
+      "version": "v1.5",
+      "effective_date": "2026-01-01",
+      "owner": "Legal, Governance & People Operations",
+      "summary": "Covers anti-harassment standards, 5% conflict-of-interest disclosure within 14 days, $75 annual vendor gift cap (no cash/gift cards), IP protection, and non-retaliation hotline.",
+      "markdown_file": "POL-GOV-001_code_of_conduct.md",
+      "pdf_file": "POL-GOV-001_code_of_conduct.pdf",
+      "page_count": 2,
+      "sections": [
+        "1. Purpose and Core Principles",
+        "2. Respectful Workplace and Anti-Harassment",
+        "3. Conflicts of Interest",
+        "4. Gifts, Hospitality, and Anti-Bribery",
+        "5. Confidentiality and Intellectual Property",
+        "6. Reporting Concerns and Non-Retaliation"
+      ]
+    }
+  ]
+}

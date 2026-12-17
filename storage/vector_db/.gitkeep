@@ -1,0 +1,3 @@
+# Placeholder to track storage/vector_db directory in Git.
+# Vector database files will be generated in Phase 2 and ignored by .gitignore.
+

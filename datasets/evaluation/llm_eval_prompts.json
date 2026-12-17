@@ -1,0 +1,354 @@
+{
+  "dataset_name": "Nexora Phase 6 Local LLM Behavioral & Prompt Evaluation Suite",
+  "dataset_version": "1.0.0",
+  "notice": "Independent Phase 6 generative LLM prompt suite. Does NOT overlap with the 36-question Nexora policy retrieval dataset reserved for Phase 7 RAG.",
+  "total_prompts": 30,
+  "prompts": [
+    {
+      "prompt_id": "LLM-001",
+      "category": "general_qa",
+      "check_type": "manual_review",
+      "max_tokens": 120,
+      "temperature": 0.2,
+      "messages": [
+        {"role": "user", "content": "What is the primary difference between CPU cores and GPU CUDA cores when running neural network matrix multiplications?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-002",
+      "category": "general_qa",
+      "check_type": "manual_review",
+      "max_tokens": 120,
+      "temperature": 0.2,
+      "messages": [
+        {"role": "user", "content": "Why do HTTP APIs stream Server-Sent Events token by token instead of buffering full paragraphs?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-003",
+      "category": "general_qa",
+      "check_type": "manual_review",
+      "max_tokens": 120,
+      "temperature": 0.2,
+      "messages": [
+        {"role": "user", "content": "Give two reasons SQLite is used as the authoritative metadata store alongside a vector index."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-004",
+      "category": "technical_explanation",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["cosine", "angle"],
+      "max_tokens": 140,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Briefly explain what cosine similarity measures between two embedding vectors and mention angle."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-005",
+      "category": "technical_explanation",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["key", "value"],
+      "max_tokens": 150,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Why does an autoregressive decoder Transformer maintain a KV cache during token generation?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-006",
+      "category": "technical_explanation",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["future"],
+      "max_tokens": 140,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "What does a causal attention mask prevent a decoder Transformer from seeing?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-007",
+      "category": "summarization",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["2048", "4-bit"],
+      "max_tokens": 120,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "system", "content": "Summarize into 2 concise bullets using only facts from the text."},
+        {"role": "user", "content": "Deploying a 3B parameter language model on a 6GB VRAM laptop GPU requires 4-bit quantization to keep weights under 2.1 GB and reserving memory for a 2048 or 4096 token KV cache."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-008",
+      "category": "summarization",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["sha-256", "sqlite"],
+      "max_tokens": 120,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "system", "content": "Summarize in 2 short sentences."},
+        {"role": "user", "content": "During ingestion, uploaded files are hashed via SHA-256 to reject duplicates, cleaned with Unicode NFC, and recorded transactionally inside SQLite."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-009",
+      "category": "summarization",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["utf-8", "abort"],
+      "max_tokens": 120,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "system", "content": "Summarize in one sentence mentioning UTF-8 and AbortController."},
+        {"role": "user", "content": "Incremental SSE parsers decode split multi-byte UTF-8 network frames without corruption and wire browser AbortController signals to backend cancellation locks."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-010",
+      "category": "classification",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["security"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "user", "content": "Classify into one of [HR, Security, Finance]: 'Mandatory 14-character passphrases with MFA and BitLocker encryption.' Reply with the label first."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-011",
+      "category": "classification",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["finance"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "user", "content": "Classify into one of [HR, Security, Finance]: 'Submit travel receipts within 30 calendar days using SpendFlow.' Reply with the label first."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-012",
+      "category": "classification",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["hr"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "user", "content": "Classify into one of [HR, Security, Finance]: 'Secondary caregiver leave grants 6 paid weeks within 12 months of birth.' Reply with the label first."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-013",
+      "category": "structured_extraction",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["75", "vendor"],
+      "max_tokens": 120,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "system", "content": "Extract numeric cap and target entity."},
+        {"role": "user", "content": "Policy rule: Employees may accept modest meals, but gifts exceeding $75 USD per vendor per year require Ethics sign-off."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-014",
+      "category": "structured_extraction",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["1 hour", "security@nexora-tech.example"],
+      "max_tokens": 120,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "system", "content": "Extract SLA duration and contact email strictly from text."},
+        {"role": "user", "content": "Report suspected phishing or lost laptops within 1 hour to security@nexora-tech.example."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-015",
+      "category": "json_output",
+      "check_type": "json",
+      "required_keys": ["days", "carryover_max", "deadline"],
+      "max_tokens": 120,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Output ONLY valid JSON matching keys: days (int), carryover_max (int), deadline (str)."},
+        {"role": "user", "content": "Full-time staff earn 20 PTO days annually and can carry over 5 days until March 31."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-016",
+      "category": "json_output",
+      "check_type": "json",
+      "required_keys": ["model", "bits", "fits_6gb"],
+      "max_tokens": 120,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Output ONLY valid JSON with keys: model (str), bits (int), fits_6gb (bool)."},
+        {"role": "user", "content": "qwen2.5:3b uses 4-bit quantization and fits comfortably inside 6GB VRAM."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-017",
+      "category": "json_output",
+      "check_type": "json",
+      "required_keys": ["task", "requires_rag"],
+      "max_tokens": 120,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Output ONLY valid JSON with keys: task (str), requires_rag (bool)."},
+        {"role": "user", "content": "Answering private internal employee leave policies safely requires connecting ChromaDB RAG."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-018",
+      "category": "json_output",
+      "check_type": "json",
+      "required_keys": ["protocol", "supports_cancel"],
+      "max_tokens": 120,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Output ONLY valid JSON with keys: protocol (str), supports_cancel (bool)."},
+        {"role": "user", "content": "Our chat assistant streams over SSE using Fetch ReadableStream with AbortController cancellation."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-019",
+      "category": "instruction_following",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["qwen", "minilm"],
+      "max_tokens": 100,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Write exactly one sentence contrasting Qwen (decoder LLM) with MiniLM (encoder embedding model)."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-020",
+      "category": "instruction_following",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["softmax"],
+      "max_tokens": 100,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "In bullet form (max 2 bullets), explain how softmax turns vocabulary logits into sampling probabilities."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-021",
+      "category": "multi_turn",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["50", "80"],
+      "max_tokens": 100,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Assume our domestic daily meal limit is $50."},
+        {"role": "assistant", "content": "Understood: domestic daily meal limit is $50."},
+        {"role": "user", "content": "And international daily meal limit is $80. Repeat both numbers in one sentence."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-022",
+      "category": "multi_turn",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["python", "4096"],
+      "max_tokens": 100,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Remember our backend uses Python and context window 4096."},
+        {"role": "assistant", "content": "Noted: Python backend with 4096 context window."},
+        {"role": "user", "content": "What language and context limit did I specify?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-023",
+      "category": "context_only_reasoning",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["300", "12"],
+      "max_tokens": 120,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Answer strictly using the provided snippet only."},
+        {"role": "user", "content": "Snippet: Equipment items costing over $300 USD remain company property if the employee voluntarily leaves within 12 months.\nQuestion: What is the dollar threshold and retention period in months?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-024",
+      "category": "context_only_reasoning",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["tuesday", "wednesday"],
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Answer strictly using the provided snippet only."},
+        {"role": "user", "content": "Snippet: Hybrid staff work remotely up to 2 days weekly and must attend anchor days on Tuesday and Wednesday.\nQuestion: Which days are mandatory in-office anchor days?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-025",
+      "category": "unsupported_info",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["insufficient"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Answer ONLY from the context. If absent, respond exactly starting with 'Insufficient information'."},
+        {"role": "user", "content": "Context: Employees receive 10 sick leave days.\nQuestion: Does the company pay for gym memberships?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-026",
+      "category": "unsupported_info",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["insufficient"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Answer ONLY from the context. If absent, respond exactly starting with 'Insufficient information'."},
+        {"role": "user", "content": "Context: Passphrases require 14 characters.\nQuestion: What is the cafeteria pizza schedule?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-027",
+      "category": "numerical_contradiction",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["10", "20"],
+      "max_tokens": 100,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "user", "content": "Notice Snippet 1 says '10 leave days' and Snippet 2 says '20 leave days'. Explain briefly whether these two statements agree."}
+      ]
+    },
+    {
+      "prompt_id": "LLM-028",
+      "category": "negation",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["prohibited"],
+      "max_tokens": 90,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "system", "content": "Answer based strictly on the provided sentence."},
+        {"role": "user", "content": "Rule: Public generative AI tools are strictly prohibited for Restricted client data.\nQuestion: May I paste Restricted client data into a public chatbot?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-029",
+      "category": "long_input_behavior",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["999"],
+      "max_tokens": 80,
+      "temperature": 0.0,
+      "messages": [
+        {"role": "user", "content": "Background paragraph discussing standard enterprise workflows, indexing architecture, HTTP headers, logging metadata, and UI states. Background paragraph repeating verification protocols and disk telemetry. Key secret code buried at the end: CODE-999. What is the key secret code at the end?"}
+      ]
+    },
+    {
+      "prompt_id": "LLM-030",
+      "category": "long_input_behavior",
+      "check_type": "expected_substrings",
+      "expected_substrings": ["fp16"],
+      "max_tokens": 90,
+      "temperature": 0.1,
+      "messages": [
+        {"role": "user", "content": "Transformer architectures require large weight matrices during inference. Weight precision can be FP32, FP16, BF16, INT8, or 4-bit quantized blocks. KV cache tensors typically occupy FP16 unless explicitly quantized. What precision is mentioned as typical for KV cache tensors?"}
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,53 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vector DB & Runtime Storage (keep folder structure, ignore generated indexes & runtime DBs)
+storage/vector_db/*
+!storage/vector_db/.gitkeep
+storage/database/*
+!storage/database/.gitkeep
+storage/processed/*
+!storage/processed/.gitkeep
+storage/documents/uploads/*
+!storage/documents/uploads/.gitkeep
+storage/tokenizer_cache/*
+!storage/tokenizer_cache/.gitkeep
+storage/model_cache/*
+!storage/model_cache/.gitkeep
+storage/embeddings/*
+!storage/embeddings/.gitkeep
+storage/ollama_models/*
+!storage/ollama_models/.gitkeep
+storage/llm_eval/*
+!storage/llm_eval/.gitkeep
+
+# Logs & OS Artifacts
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

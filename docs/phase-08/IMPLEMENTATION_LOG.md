@@ -1,0 +1,9 @@
+# Phase 8 Implementation Log
+
+1. **Audit & Failure Forensics**: Verified all `8` Nexora policies, `54` active chunks/embeddings, ChromaDB `1.5.9` collection, Ollama `v0.40.22` (`qwen2.5:3b` `Q4_K_M`), `pip check` clean, `vite build` (`3.16s`), and `70` passing baseline tests. Documented Phase 7 root causes in `PHASE7_FAILURE_ANALYSIS.md`.
+2. **Approved Model Download**: Downloaded pinned `cross-encoder/ms-marco-MiniLM-L6-v2` (`rev 233902d25c440f23af6f7d6e94d2946bac0bee0a`, `apache-2.0`, `90,870,598` bytes) into `storage/model_cache/`.
+3. **Modules Implemented**: Added `ai/retrieval/sparse/`, `ai/retrieval/hybrid/`, `ai/retrieval/reranking/`, `ai/retrieval/optimization/`, and Phase 8 RAG components (`query_decomposition.py`, `multi_hop.py`, `context_compression.py`, `advanced_pipeline.py`, `advanced_streaming.py`, `ablation.py`).
+4. **Evaluation & Bug Fixes**: Constructed `datasets/evaluation/rag_eval_v8.json` (`36` primary + `12` holdout). During development-split testing, fixed false cross-doc conflict tokens (`GENERIC_CONFLICT_NOISE`), `EVAL-023` allowed-before-object exception polarity regex, broken scenario-premise decomposition in `EVAL-024`, sequential multi-hop execution (preventing Rust fast-tokenizer borrow panics), and unnecessary single-hop multi-hop triggering.
+5. **Freeze & Unseen Holdout Verification**: Froze `G_full_advanced_multihop` (`10/10` dev E2E), verified `9/9` (`100%`) answerables on unseen holdout vs `8/9` Dense Baseline, and recorded full A–G & 3-model VRAM coexistence (`2682 / 6141 MiB`).
+6. **Backend, UI, Experiments & Tests**: Added Phase 8 FastAPI endpoints (preserving Phase 5 `/compare` & Phase 7 tests), upgraded `RetrievalLabPage`, `ModelEvaluationPage`, `AssistantPage`, and `OverviewPage`, executed all `27` experiments cleanly, and verified `84 passed` in `pytest` + clean `vite build`.
+
